@@ -248,23 +248,22 @@ export default defineConfig({
 	],
 	resolve: {
 		alias: {
-			'~': resolve(__dirname, './'),
-			'@': resolve(__dirname, 'src'), // 设置 `@` 指向 `src` 目录
+			'~': resolve(import.meta.dirname, './'),
+			'@': resolve(import.meta.dirname, 'src'), // 设置 `@` 指向 `src` 目录
 		},
 		extensions: ['.js', '.ts', '.jsx', '.tsx', '.json', '.vue', '.mjs'],
 	},
 	build: {
 		target: 'esnext',
-		minify: 'esbuild',
 		assetsInlineLimit: 4096,
 		emptyOutDir: true,
-		rollupOptions: {
+		rolldownOptions: {
 			output: {
 				// Optimize chunk file naming
 				chunkFileNames: 'assets/js/[name]-[hash].js',
 				entryFileNames: 'assets/js/[name]-[hash].js',
 				assetFileNames: (assetInfo) => {
-					const ext = assetInfo.name.split('.').pop();
+					const ext = assetInfo.names[0].split('.').pop();
 					if (/css/i.test(ext)) return 'assets/css/[name]-[hash][extname]';
 					if (/png|jpe?g|svg|gif|webp|avif/i.test(ext)) return 'assets/img/[name]-[hash][extname]';
 					return 'assets/[name]-[hash][extname]';

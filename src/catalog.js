@@ -2,7 +2,7 @@ import inventory from './inventory.js';
 
 export const SITE_URL = 'https://simplicity-coral.vercel.app';
 export const PRICE_ADJUSTMENT = 2;
-export const CATALOG_LAST_UPDATED = '2026-08-30';
+export const CATALOG_LAST_UPDATED = '2026-12-03';
 
 const slugify = (value) =>
 	value

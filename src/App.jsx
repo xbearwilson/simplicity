@@ -93,6 +93,7 @@ const ORDER_UI = {
 
 export default function Simplicity() {
 	const [language, setLanguage] = useState(() => {
+		if (location.pathname.startsWith('/ja')) return 'ja';
 		try { return sessionStorage.getItem('simplicity_language') === 'ja' ? 'ja' : 'zh'; } catch { return 'zh'; }
 	});
 	const anchorRef = useRef(null);
@@ -106,7 +107,10 @@ export default function Simplicity() {
 		setLanguage(next);
 	};
 	useLayoutEffect(() => {
-		document.documentElement.lang = ja ? 'ja' : 'zh-Hant';
+		// /ja/ is the Japanese URL, so a copied link keeps its language.
+		history.replaceState(history.state, '', (language === 'ja' ? '/ja/' : '/') + location.search + location.hash);
+		try { sessionStorage.setItem('simplicity_language', language); } catch { /* session storage is optional */ }
+		document.documentElement.lang = language === 'ja' ? 'ja' : 'zh-Hant';
 		document.title = ja ? '簡實新村|新店村|商品カタログ Simplicity & Honesty Xindian Village' : '簡實新村|新店村|Simplicity & Honesty Xindian Village';
 		const saved = anchorRef.current;
 		if (!saved) return;
@@ -419,7 +423,7 @@ export default function Simplicity() {
 				<LazyLoadImage
 					placeholderSrc={PlaceholderImage}
 					className='img'
-					src={pic}
+					src={pic.replace(/^\.\//, '/')}
 					alt={`簡實新村|新店村::${displayName} ${ename}`}
 					title={`簡實新村|新店村::${displayName} ${ename}`}
 					loading='lazy'
@@ -580,6 +584,7 @@ export default function Simplicity() {
 				ref={AppRef}
 				className={cartLines.length > 0 ? 'App has-cart' : 'App'}
 			>
+				<h1 className='sr-only'>{ja ? '簡實新村 老麺まんじゅう（新北市新店区）' : '簡實新村老麵饅頭（新北市新店區）'}</h1>
 				<div
 					ref={topRef}
 					className='top'
@@ -719,12 +724,13 @@ export default function Simplicity() {
 					<div>
 						<div>簡實新村|新店村|Simplicity & Honesty Xindian Village</div>
 						<div>{ja ? '営業時間：' : '營業時間：'}Business Hours:</div>
-						<div>{ja ? '月〜水、金〜土：12am-19pm' : '週一~週三，週五~週六：12am-19pm'}</div>
-						<div>Mon-Wed, Fri-Sat: 12am-19pm</div>
-						<div>{ja ? '休日：11:30am-18pm' : '假日：11:30am-18pm'}</div>
-						<div>Holiday: 11:30am-18pm</div>
+						<div>{ja ? '月〜水・金：12:00-19:00' : '週一~週三，週五：12:00-19:00'}</div>
+						<div>Mon-Wed, Fri: 12:00-19:00</div>
+						<div>{ja ? '土曜：11:30-18:00' : '週六（假日）：11:30-18:00'}</div>
+						<div>Saturday: 11:30-18:00</div>
 						<div className='m point'>{ja ? 'ご予約は午後にお電話ください（2〜3日前まで）' : '預約請於下午來電 (須提前 2 ~ 3 日)'}</div>
 						<div className='m point'>{ja ? '定休日：毎週木・日曜日（特別休業日は事前にお知らせします）' : '固定店休日：每週 四、日 (如遇特別店休日將提前公告之)'}</div>
+						<div className='sr-only'><a tabIndex={-1} href={ja ? '/ja/about' : '/about'}>{ja ? '簡實新村について・よくある質問' : '關於簡實新村・常見問題'}</a>｜<a tabIndex={-1} href={ja ? '/ja/visit' : '/visit'}>{ja ? 'アクセス' : '前往資訊'}</a></div>
 					</div>
 					<div>
 						<div>{ja ? '住所：' : '地址：'}Address:</div>
@@ -852,7 +858,7 @@ export default function Simplicity() {
 				>
 					<img
 						className='logo'
-						src='./logo.svg'
+						src='/logo.svg'
 						alt=''
 					/>
 					<span>{ja ? '読み込み中 Loading' : '載入中 Loading'}</span>
@@ -874,7 +880,7 @@ export default function Simplicity() {
 		}
 
 		// 2. 提取所有產品圖片 URL
-		const imageUrls = data.map((item) => item.pic);
+		const imageUrls = data.map((item) => item.pic.replace(/^\.\//, '/'));
 		const totalImages = imageUrls.length;
 		let loadedCount = 0;
 		let timeoutId;

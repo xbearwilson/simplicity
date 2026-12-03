@@ -1,4 +1,686 @@
 {
+	"redirects": [
+		{
+			"source": "/products/9-milk-taro-shreds-mantou",
+			"destination": "/products/9-taro-shreds-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/10-wheat-pumpkin-mantou",
+			"destination": "/products/10-oatmeal-pumpkin-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/11-brown-suger-mantou",
+			"destination": "/products/12-brown-suger-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/12-sesame-mantou",
+			"destination": "/products/13-sesame-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/13-purple-rice-mantou",
+			"destination": "/products/14-purple-rice-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/14-cacao-mantou",
+			"destination": "/products/15-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/15-matcha-mantou",
+			"destination": "/products/16-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/16-peanut-mantou",
+			"destination": "/products/17-peanut-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/17-taro-shreds-mantou",
+			"destination": "/products/18-taro-shreds-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/18-tieguanyin-mantou",
+			"destination": "/products/19-tieguanyin-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/19-cranberry-milk-mantou",
+			"destination": "/products/20-cranberry-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/20-berries-mantou",
+			"destination": "/products/21-berries-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/21-taro-filled-mantou",
+			"destination": "/products/22-taro-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/22-milk-taro-filled-mantou",
+			"destination": "/products/23-milk-taro-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/23-taro-red-bean-filled-mantou",
+			"destination": "/products/24-taro-red-bean-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/24-mashed-taro-filled-cheese-mantou",
+			"destination": "/products/26-mashed-taro-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/25-mashed-taro-filled-cheese-mantou",
+			"destination": "/products/26-mashed-taro-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/25-mashed-taro-meat-floss-filled-mantou",
+			"destination": "/products/27-mashed-taro-meat-floss-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/26-mashed-taro-meat-floss-filled-mantou",
+			"destination": "/products/27-mashed-taro-meat-floss-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/26-walnut-cream-cheese-filled-tieguanyin-mantou",
+			"destination": "/products/31-walnut-cream-cheese-filled-tieguanyin-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/27-red-bean-filled-tieguanyin-mantou",
+			"destination": "/products/32-red-bean-filled-tieguanyin-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/27-sesame-walnut-filled-cinnamon-mantou",
+			"destination": "/products/28-sesame-walnut-filled-cinnamon-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/28-nuts-filled-mantou",
+			"destination": "/products/33-nuts-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/28-peanuts-cashews-filled-cinnamon-mantou",
+			"destination": "/products/29-peanuts-cashews-filled-cinnamon-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/29-grape-creamy-milk-butter-filled-cinnamon-mantou",
+			"destination": "/products/30-grape-creamy-milk-butter-filled-cinnamon-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/29-peanut-filled-sesame-mantou-roll",
+			"destination": "/products/34-peanut-filled-sesame-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/30-sesame-filled-peanut-mantou-roll",
+			"destination": "/products/35-sesame-filled-peanut-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/30-walnut-cream-cheese-filled-tieguanyin-mantou",
+			"destination": "/products/31-walnut-cream-cheese-filled-tieguanyin-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/31-chesnut-filled-peanut-mantou",
+			"destination": "/products/36-chesnut-filled-peanut-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/31-red-bean-filled-tieguanyin-mantou",
+			"destination": "/products/32-red-bean-filled-tieguanyin-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/32-cacao-cheese-mantou",
+			"destination": "/products/37-cacao-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/32-nuts-filled-mantou",
+			"destination": "/products/33-nuts-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/33-chesnut-filled-cacao-mantou",
+			"destination": "/products/38-chesnut-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/33-peanut-filled-sesame-mantou-roll",
+			"destination": "/products/34-peanut-filled-sesame-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/34-cranberry-filled-cacao-mantou",
+			"destination": "/products/39-cranberry-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/34-sesame-filled-peanut-mantou-roll",
+			"destination": "/products/35-sesame-filled-peanut-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/35-chesnut-filled-peanut-mantou",
+			"destination": "/products/36-chesnut-filled-peanut-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/35-cranberry-cream-cheese-filled-cacao-mantou",
+			"destination": "/products/41-cranberry-cream-cheese-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/36-cacao-cheese-mantou",
+			"destination": "/products/37-cacao-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/36-milk-sesame-mantou-roll",
+			"destination": "/products/43-milk-sesame-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/37-chesnut-cheese-filled-milk-mantou",
+			"destination": "/products/44-chesnut-cheese-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/37-chesnut-filled-cacao-mantou",
+			"destination": "/products/38-chesnut-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/38-cranberry-cream-cheese-filled-milk-mantou",
+			"destination": "/products/45-cranberry-cream-cheese-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/38-cranberry-filled-cacao-mantou",
+			"destination": "/products/39-cranberry-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/39-cranberry-creamy-milk-butter-filled-milk-mantou",
+			"destination": "/products/46-cranberry-creamy-milk-butter-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/39-peanut-macadamia-filled-cacao-mantou",
+			"destination": "/products/40-peanut-macadamia-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/40-cranberry-cream-cheese-filled-cacao-mantou",
+			"destination": "/products/41-cranberry-cream-cheese-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/40-sweet-potato-nuts-filled-purple-rice-mantou",
+			"destination": "/products/47-sweet-potato-nuts-filled-purple-rice-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/41-chestnut-cheese-filled-cacao-mantou",
+			"destination": "/products/42-chestnut-cheese-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/41-red-bean-filled-purple-rice-mantou",
+			"destination": "/products/48-red-bean-filled-purple-rice-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/42-chesnut-cream-cheese-filled-matcha-mantou",
+			"destination": "/products/49-chesnut-cream-cheese-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/42-milk-sesame-mantou-roll",
+			"destination": "/products/43-milk-sesame-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/43-chesnut-cheese-filled-milk-mantou",
+			"destination": "/products/44-chesnut-cheese-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/43-red-bean-filled-matcha-mantou",
+			"destination": "/products/50-red-bean-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/44-cranberry-cream-cheese-filled-matcha-mantou",
+			"destination": "/products/51-cranberry-cream-cheese-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/44-cranberry-cream-cheese-filled-milk-mantou",
+			"destination": "/products/45-cranberry-cream-cheese-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/45-cranberry-creamy-milk-butter-filled-milk-mantou",
+			"destination": "/products/46-cranberry-creamy-milk-butter-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/45-taro-filled-matcha-mantou",
+			"destination": "/products/52-taro-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/46-quinoa-sesame-mantou-roll",
+			"destination": "/products/54-quinoa-sesame-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/46-sweet-potato-nuts-filled-purple-rice-mantou",
+			"destination": "/products/47-sweet-potato-nuts-filled-purple-rice-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/47-red-bean-filled-purple-rice-mantou",
+			"destination": "/products/48-red-bean-filled-purple-rice-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/47-taro-filled-quinoa-mantou",
+			"destination": "/products/55-taro-filled-quinoa-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/48-chesnut-cream-cheese-filled-matcha-mantou",
+			"destination": "/products/49-chesnut-cream-cheese-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/48-nuts-filled-quinoa-mantou",
+			"destination": "/products/56-nuts-filled-quinoa-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/49-red-bean-filled-cheese-mantou",
+			"destination": "/products/58-red-bean-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/49-red-bean-filled-matcha-mantou",
+			"destination": "/products/50-red-bean-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/50-cranberry-cream-cheese-filled-matcha-mantou",
+			"destination": "/products/51-cranberry-cream-cheese-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/50-creamy-milk-butter-filled-cacao-mantou",
+			"destination": "/products/59-creamy-milk-butter-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/51-creamy-milk-butter-filled-earl-mantou",
+			"destination": "/products/60-creamy-milk-butter-filled-earl-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/51-taro-filled-matcha-mantou",
+			"destination": "/products/52-taro-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/52-cranberry-pineapple-filled-cream-cheese-mantou",
+			"destination": "/products/61-cranberry-pineapple-filled-cream-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/52-passion-fruit-macadamia-nuts-filled-matcha-mantou",
+			"destination": "/products/53-passion-fruit-macadamia-nuts-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/53-cheese-filled-mantou-roll",
+			"destination": "/products/63-cheese-filled-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/53-quinoa-sesame-mantou-roll",
+			"destination": "/products/54-quinoa-sesame-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/54-taro-filled-quinoa-mantou",
+			"destination": "/products/55-taro-filled-quinoa-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/54-taro-shreds-cheese-filled-mantou-roll",
+			"destination": "/products/64-taro-shreds-cheese-filled-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/55-golden-taro-shreds-cheese-filled-mantou-roll",
+			"destination": "/products/65-golden-taro-shreds-cheese-filled-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/55-nuts-filled-quinoa-mantou",
+			"destination": "/products/56-nuts-filled-quinoa-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/56-pumpkin-macadamia-filled-quinoa-mantou",
+			"destination": "/products/57-pumpkin-macadamia-filled-quinoa-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/56-salted-egg-creamy-milk-butter-brown-suger-mantou",
+			"destination": "/products/66-salted-egg-creamy-milk-butter-brown-suger-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/57-king-oyster-mushroom-filled-cheese-mantou",
+			"destination": "/products/67-king-oyster-mushroom-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/57-red-bean-filled-cheese-mantou",
+			"destination": "/products/58-red-bean-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/58-creamy-milk-butter-filled-cacao-mantou",
+			"destination": "/products/59-creamy-milk-butter-filled-cacao-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/58-king-oyster-mushroom-filled-quinoa-cheese-mantou",
+			"destination": "/products/68-king-oyster-mushroom-filled-quinoa-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/59-braised-meatball-filled-mantou",
+			"destination": "/products/69-braised-meatball-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/59-creamy-milk-butter-filled-earl-mantou",
+			"destination": "/products/60-creamy-milk-butter-filled-earl-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/60-cranberry-pineapple-filled-cream-cheese-mantou",
+			"destination": "/products/61-cranberry-pineapple-filled-cream-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/60-pork-with-salted-vegetables-filled-mantou",
+			"destination": "/products/70-pork-with-salted-vegetables-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/61-passion-fruit-cranberry-filled-cream-cheese-mantou",
+			"destination": "/products/62-passion-fruit-cranberry-filled-cream-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/61-smoked-cheese-chicken-filled-mantou",
+			"destination": "/products/71-smoked-cheese-chicken-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/62-cheese-filled-mantou-roll",
+			"destination": "/products/63-cheese-filled-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/62-german-sausage-mantou",
+			"destination": "/products/72-german-sausage-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/63-chili-popcorn-chicken-mantou",
+			"destination": "/products/73-chili-popcorn-chicken-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/63-taro-shreds-cheese-filled-mantou-roll",
+			"destination": "/products/64-taro-shreds-cheese-filled-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/64-golden-taro-shreds-cheese-filled-mantou-roll",
+			"destination": "/products/65-golden-taro-shreds-cheese-filled-mantou-roll",
+			"permanent": true
+		},
+		{
+			"source": "/products/64-meat-floss-walnut-filled-mantou",
+			"destination": "/products/74-meat-floss-walnut-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/65-meat-floss-filled-cheese-mantou",
+			"destination": "/products/75-meat-floss-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/65-salted-egg-creamy-milk-butter-brown-suger-mantou",
+			"destination": "/products/66-salted-egg-creamy-milk-butter-brown-suger-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/66-king-oyster-mushroom-filled-cheese-mantou",
+			"destination": "/products/67-king-oyster-mushroom-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/66-meat-floss-filled-cheese-mantou",
+			"destination": "/products/76-meat-floss-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/67-king-oyster-mushroom-filled-quinoa-cheese-mantou",
+			"destination": "/products/68-king-oyster-mushroom-filled-quinoa-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/67-oatmeal-salted-egg-pumpkin-filled-mantou",
+			"destination": "/products/77-oatmeal-salted-egg-pumpkin-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/67-wheat-salted-egg-pumpkin-filled-mantou",
+			"destination": "/products/77-oatmeal-salted-egg-pumpkin-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/68-braised-meatball-filled-mantou",
+			"destination": "/products/69-braised-meatball-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/68-oatmeal-nuts-filled-cheese-mantou",
+			"destination": "/products/78-oatmeal-nuts-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/68-wheat-nuts-filled-cheese-mantou",
+			"destination": "/products/78-oatmeal-nuts-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/69-oatmeal-vegetarian-floss-filled-mantou",
+			"destination": "/products/79-oatmeal-vegetarian-floss-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/69-pork-with-salted-vegetables-filled-mantou",
+			"destination": "/products/70-pork-with-salted-vegetables-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/69-wheat-vegetarian-floss-filled-mantou",
+			"destination": "/products/79-oatmeal-vegetarian-floss-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/70-oatmeal-pumpkin-filled-cheese-mantou",
+			"destination": "/products/80-oatmeal-pumpkin-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/70-smoked-cheese-chicken-filled-mantou",
+			"destination": "/products/71-smoked-cheese-chicken-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/70-wheat-pumpkin-filled-cheese-mantou",
+			"destination": "/products/80-oatmeal-pumpkin-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/71-german-sausage-mantou",
+			"destination": "/products/72-german-sausage-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/71-oatmeal-pumpkin-filled-mantou",
+			"destination": "/products/81-oatmeal-pumpkin-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/71-wheat-pumpkin-filled-mantou",
+			"destination": "/products/81-oatmeal-pumpkin-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/72-cheese-pumpkin-filled-milk-mantou",
+			"destination": "/products/82-cheese-pumpkin-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/72-chili-popcorn-chicken-mantou",
+			"destination": "/products/73-chili-popcorn-chicken-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/73-meat-floss-walnut-filled-mantou",
+			"destination": "/products/74-meat-floss-walnut-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/73-taro-red-bean-filled-mantou",
+			"destination": "/products/25-taro-red-bean-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/74-mashed-taro-pineapple-filled-mantou",
+			"destination": "/products/84-mashed-taro-pineapple-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/74-meat-floss-filled-cheese-mantou",
+			"destination": "/products/75-meat-floss-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/75-mashed-taro-pineapple-filled-mantou",
+			"destination": "/products/85-mashed-taro-pineapple-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/76-cranberry-creamy-milk-butter-filled-matcha-mantou",
+			"destination": "/products/86-cranberry-creamy-milk-butter-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/76-oatmeal-salted-egg-pumpkin-filled-mantou",
+			"destination": "/products/77-oatmeal-salted-egg-pumpkin-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/77-corn-cheese-filled-mantou",
+			"destination": "/products/87-corn-cheese-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/77-oatmeal-nuts-filled-cheese-mantou",
+			"destination": "/products/78-oatmeal-nuts-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/78-oatmeal-vegetarian-floss-filled-mantou",
+			"destination": "/products/79-oatmeal-vegetarian-floss-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/79-oatmeal-pumpkin-filled-cheese-mantou",
+			"destination": "/products/80-oatmeal-pumpkin-filled-cheese-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/80-oatmeal-pumpkin-filled-mantou",
+			"destination": "/products/81-oatmeal-pumpkin-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/81-cheese-pumpkin-filled-milk-mantou",
+			"destination": "/products/82-cheese-pumpkin-filled-milk-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/82-taro-red-bean-filled-mantou",
+			"destination": "/products/25-taro-red-bean-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/83-mashed-taro-pineapple-filled-mantou",
+			"destination": "/products/84-mashed-taro-pineapple-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/85-cranberry-creamy-milk-butter-filled-matcha-mantou",
+			"destination": "/products/86-cranberry-creamy-milk-butter-filled-matcha-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/86-corn-cheese-filled-mantou",
+			"destination": "/products/87-corn-cheese-filled-mantou",
+			"permanent": true
+		},
+		{
+			"source": "/products/87-mango-filled-cream-cheese-mantou",
+			"destination": "/category/category-taro-filled",
+			"permanent": true
+		},
+		{
+			"source": "/favicon.ico",
+			"destination": "/logoF.svg",
+			"permanent": true
+		}
+	],
 	"headers": [
 		{
 			"source": "/(.*)",

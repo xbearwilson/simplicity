@@ -1,12 +1,7 @@
 module.exports = {
 	plugins: {
-		// 1. Import resolution - must be first
-		'postcss-import': {},
-
-		// 2. CSS nesting support
-		'postcss-nested': {},
-
-		// 3. Modern CSS features (stage 2 = widely supported)
+		// Nesting and @import are already handled by Sass and Vite.
+		// 1. Modern CSS features (stage 2 = widely supported)
 		'postcss-preset-env': {
 			stage: 2,
 			features: {
@@ -15,26 +10,23 @@ module.exports = {
 			},
 		},
 
-		// 4. Custom easing functions
-		'postcss-easings': {},
-
-		// 5. Browser prefixes
+		// 2. Browser prefixes
 		autoprefixer: {
 			overrideBrowserslist: ['last 2 versions', '> 1%', 'not dead'],
 			grid: false,
 		},
 
-		// 6. Combine duplicate selectors for cleaner CSS
+		// 3. Combine duplicate selectors for cleaner CSS
 		'postcss-combine-duplicated-selectors': {
 			removeDuplicatedProperties: true,
 		},
 
-		// 7. Sort and optimize media queries (desktop-first: desktopFirst: true, mobile-first: false)
+		// 4. Sort and optimize media queries (desktop-first: desktopFirst: true, mobile-first: false)
 		'postcss-sort-media-queries': {
 			sort: 'desktop-first', // Change to 'mobile-first' if needed
 		},
 
-		// 8. Production-only minification
+		// 5. Production-only minification
 		...(process.env.NODE_ENV === 'production'
 			? {
 					cssnano: {
